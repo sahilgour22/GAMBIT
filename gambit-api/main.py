@@ -115,7 +115,11 @@ app.add_middleware(
         os.getenv("FRONTEND_URL", "http://localhost:5173"),
         "http://localhost:3000",
         "http://localhost:5174",
+        # Allow all Vercel preview/prod deployments
+        "https://gambit-lemon.vercel.app",
+        "https://gambit.vercel.app",
     ],
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd gambit-ui && npm install && npm run build",
+  "outputDirectory": "gambit-ui/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
