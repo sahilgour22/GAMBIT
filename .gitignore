@@ -1,0 +1,20 @@
+# Python backend
+gambit-api/__pycache__/
+gambit-api/**/__pycache__/
+gambit-api/*.py[cod]
+gambit-api/venv/
+gambit-api/.env
+gambit-api/*.log
+
+# Frontend dependencies & build
+gambit-ui/node_modules/
+gambit-ui/dist/
+gambit-ui/.env
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.log
